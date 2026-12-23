@@ -3,7 +3,7 @@
 # amplifier takes I2S on GPIO1, GPIO2 and GPIO40: the pins of the relay connector, so not together with Guition relays.
 # Every name, label and hint below is a key into translations/<language>.json, part "app".
 id: guition_speaker
-version: 0.1.0
+version: 0.2.0
 api: "0.8"
 icon: speaker
 maintainer: woldhek
