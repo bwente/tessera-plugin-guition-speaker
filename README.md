@@ -23,7 +23,7 @@ not use it. This plugin makes it the screen's speaker, so plugins that play soun
 ## Set up
 
 1. In Tessera, open Plugins, choose **Add with a link** and paste
-   `https://github.com/woldhek/tessera-plugin-guition-speaker`.
+   `https://github.com/bwente/tessera-plugin-guition-speaker`.
 2. Tick the Guition 4-inch screen and apply. The screen builds once.
 3. Watch the screen's log once it starts: `I2S bus running in silence at 16000 Hz` says the amplifier gets its clock.
    `I2S bus did not start` means: power off and disconnect the speaker before anything else.
@@ -60,3 +60,8 @@ entities of the screen in Home Assistant.
   plugin binds the same way. They are not part of the plugin API and may change with a release of Tessera.
 - Checked with the plugins repository's `check.py`, and ESPHome 2026.11.1 accepts its config beside Tessera 0.4.124 and
   Tap sound, and it builds. Run on a modified screen: the bus starts in silence, sounds and announcements play.
+
+## Credits
+
+Made by [Anton Woldhek](https://github.com/woldhek), who wrote the first version and handed the plugin over. Looked
+after by [bwente](https://github.com/bwente) since 0.2.0. Problems and questions are welcome in this repository's issues.

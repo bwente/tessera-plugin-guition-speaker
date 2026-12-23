@@ -6,6 +6,7 @@
 - The bus runs at 16 kHz: the app's sounds are 16 kHz, and the RGB panel keeps more PSRAM bandwidth.
 - The log says whether the bus started.
 - The README says how to try the speaker safely.
+- The plugin has a new maintainer and a new address: github.com/bwente/tessera-plugin-guition-speaker.
 
 ## 0.1.0 - 2026-11-14
 - First version: the Guition 4-inch's speaker output as the screen's speaker, with a volume and a test chime.

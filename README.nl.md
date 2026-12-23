@@ -24,7 +24,7 @@ een melding speelt.
 ## Instellen
 
 1. Open in Tessera Plugins, kies **Add with a link** en plak
-   `https://github.com/woldhek/tessera-plugin-guition-speaker`.
+   `https://github.com/bwente/tessera-plugin-guition-speaker`.
 2. Vink het Guition 4-inch-scherm aan en pas toe. Het scherm bouwt één keer.
 3. Kijk naar het log van het scherm zodra het start: `I2S bus running in silence at 16000 Hz` zegt dat de versterker
    zijn klok krijgt. `I2S bus did not start` betekent: haal de stroom eraf en koppel de speaker los, voor al het andere.
@@ -64,3 +64,9 @@ Guition-speaker) en zijn entiteiten van het scherm in Home Assistant.
 - Gecontroleerd met `check.py` van de plugins-repository, en ESPHome 2026.11.1 accepteert de config naast Tessera
   0.4.124 en Tap sound, en hij bouwt. Gedraaid op een aangepast scherm: de bus start in stilte, geluiden en
   aankondigingen spelen.
+
+## Met dank aan
+
+Gemaakt door [Anton Woldhek](https://github.com/woldhek), die de eerste versie schreef en de plugin heeft overgedragen.
+Sinds 0.2.0 onderhouden door [bwente](https://github.com/bwente). Problemen en vragen zijn welkom bij de issues van
+deze repository.
