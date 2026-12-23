@@ -14,6 +14,11 @@ not use it. This plugin makes it the screen's speaker, so plugins that play soun
   board: the speaker output needs those resistors moved or the pads bridged, as described in the Home Assistant
   community thread on this screen. Without it the plugin builds and runs, and you hear nothing. The plugin cannot see
   how the board is wired; the board's name alone does not say it.
+
+  ![Close-up of the board beside the amplifier: bridge the pads R21, R22 and R23, leave R25, R26 and R27 open.](docs/solder-pads.jpg)
+
+  In the picture: bridge R21, R22 and R23, and leave R25, R26 and R27 open. Check the names on your own board first.
+
 - **A loudspeaker** on the board's speaker connector (P7): a small one of 4 or 8 ohms, on its own two wires.
   Never connect either of its terminals to ground. Change wiring with all power off, and keep the screen off its mains
   base while you try it on the bench.

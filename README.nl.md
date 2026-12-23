@@ -15,6 +15,11 @@ een melding speelt.
   versterker. Kijk op je eigen bord: voor de speakeruitgang moeten die weerstandjes verplaatst of de pads doorverbonden
   worden, zoals beschreven in de draad over dit scherm op de Home Assistant-community. Zonder dat bouwt en draait de
   plugin, en hoor je niets. De plugin kan niet zien hoe het bord bedraad is; de naam van het bord alleen zegt het niet.
+
+  ![Close-up van het bord naast de versterker: verbind de pads R21, R22 en R23 door, laat R25, R26 en R27 open.](docs/solder-pads.nl.jpg)
+
+  Op de foto: verbind R21, R22 en R23 door, en laat R25, R26 en R27 open. Kijk eerst naar de namen op je eigen bord.
+
 - **Een luidspreker** op de speakerconnector van het bord (P7): een kleine van 4 of 8 ohm, op zijn eigen twee draden.
   Verbind nooit een van zijn aansluitingen met massa. Verander de bedrading met alle stroom eraf, en houd het scherm van
   zijn netvoedingsbasis zolang je het op de werkbank probeert.
