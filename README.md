@@ -5,7 +5,7 @@
 
 The Guition 4-inch screen (ESP32-S3-4848S040) has an amplifier for a small loudspeaker on its board, but Tessera does
 not use it. This plugin makes it the screen's speaker, so plugins that play sounds work on this screen too: the
-**Alarm clock**, **Timers**, **Pomodoro** and **Tap sound**, and the sound the app plays with an alert.
+**Alarm clock**, **Timers**, **Pomodoro** and **Tap sound**.
 
 ## Before you add it
 
@@ -60,9 +60,9 @@ entities of the screen in Home Assistant.
   bus, where it can hum and heat the speaker. Nothing in firmware protects the speaker during a reset, a boot that
   stalls or a failed update, before the bus starts. For the first starts, stay with the screen and feel the speaker;
   cut the power if it hums, pops again and again or gets warm.
-- The sound the app plays with an alert, a doorbell's chime where the screen has one, and an alarm that plays louder
-  than the screen's volume use Tessera's own audio functions, which a board with a speaker binds at boot and this
-  plugin binds the same way. They are not part of the plugin API and may change with a release of Tessera.
+- It plays the sounds of plugins. The sound the app plays with an alert and a doorbell's chime stay silent on this
+  screen, and an alarm plays at the speaker's volume, never louder: Tessera connects those only on boards with a speaker
+  of their own, and the plugin API has no way to do it yet.
 - Checked with the plugins repository's `check.py`, and ESPHome 2026.11.1 accepts its config beside Tessera 0.4.124 and
   Tap sound, and it builds. Run on a modified screen: the bus starts in silence, sounds and announcements play.
 

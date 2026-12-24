@@ -13,8 +13,8 @@ speaker:
   # amplifier that loses its clock pops when it gets it back, before every sound. `mono` sends the sound on both
   # channels, whichever one the NS4168 is wired to play.
   # The running bus also means the NS4168 never sits on an idle bus, where it can hum and heat the speaker. It runs at
-  # 16 kHz, as on Tessera's Guition P4: the app's alert sounds are 16 kHz, and a third of the I2S traffic of 48 kHz leaves more PSRAM bandwidth
-  # for the RGB panel, which tears when it is starved.
+  # 16 kHz, as on Tessera's Guition P4: a third of the I2S traffic of 48 kHz leaves more PSRAM bandwidth for the RGB
+  # panel, which tears when it is starved.
   - platform: i2s_audio
     id: guition_speaker_out
     i2s_audio_id: guition_speaker_bus

@@ -5,8 +5,7 @@
 
 Het Guition 4-inch-scherm (ESP32-S3-4848S040) heeft een versterker voor een kleine luidspreker op het bord, maar
 Tessera gebruikt hem niet. Deze plugin maakt er de speaker van het scherm van, zodat plugins met geluid ook op dit
-scherm werken: de **Wekker** (Alarm clock), **Timers**, **Pomodoro** en **Tap sound**, en het geluid dat de app bij
-een melding speelt.
+scherm werken: de **Wekker** (Alarm clock), **Timers**, **Pomodoro** en **Tap sound**.
 
 ## Voordat je hem toevoegt
 
@@ -62,10 +61,9 @@ Guition-speaker) en zijn entiteiten van het scherm in Home Assistant.
   op een stille bus, waar hij kan brommen en de speaker warm kan maken. Niets in de firmware beschermt de speaker
   tijdens een reset, een start die blijft hangen of een mislukte update, voordat de bus start. Blijf bij de eerste
   starts bij het scherm en voel aan de speaker; haal de stroom eraf als hij bromt, steeds weer plopt of warm wordt.
-- Het geluid dat de app bij een melding speelt, het belletje van een deurbel waar het scherm er een heeft, en een
-  alarm dat luider speelt dan het volume van het scherm gebruiken Tessera's eigen audiofuncties, die een bord met een
-  speaker bij het starten koppelt en deze plugin op dezelfde manier. Ze horen niet bij de plugin-API en kunnen
-  veranderen met een release van Tessera.
+- Hij speelt de geluiden van plugins. Het geluid dat de app bij een melding speelt en het belletje van een deurbel
+  blijven stil op dit scherm, en een alarm speelt op het volume van de speaker, nooit luider: Tessera koppelt die alleen
+  op borden met een eigen speaker, en de plugin-API heeft daar nog geen manier voor.
 - Gecontroleerd met `check.py` van de plugins-repository, en ESPHome 2026.11.1 accepteert de config naast Tessera
   0.4.124 en Tap sound, en hij bouwt. Gedraaid op een aangepast scherm: de bus start in stilte, geluiden en
   aankondigingen spelen.

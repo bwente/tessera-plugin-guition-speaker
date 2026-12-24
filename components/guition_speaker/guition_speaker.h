@@ -34,23 +34,19 @@ class GuitionSpeaker : public Component, public tessera::Plugin {
     check_start();
   }
   // Once the screen is up: the bus starts in silence and keeps running, so the amplifier's pop falls in the start, and
-  // the amplifier never sits on an idle bus, where it can hum and heat the speaker. Then the screen's own
-  // sounds, which Tessera binds only on boards with a speaker of their own, are bound to this one (guition_speaker.cpp).
+  // the amplifier never sits on an idle bus, where it can hum and heat the speaker.
   void on_ready() override {
     apply_volume();
     output_->set_audio_stream_info(audio::AudioStreamInfo(16, 1, RATE));
     output_->start();
     started_ = millis();
-    bind_screen_sounds();
   }
   void before_update() override { sounds_.stop(); }
   bool settings(tessera::SettingsPage &page) override;
 
   void set_output(speaker::Speaker *s) { output_ = s; }
-  void set_speaker(speaker::Speaker *s) {
-    speaker_ = s;
-    sounds_.set_speaker(s);
-  }
+  // ts_speaker, the resampler every sound plays on.
+  void set_speaker(speaker::Speaker *s) { sounds_.set_speaker(s); }
   void set_volume(number::Number *n) { volume_ = n; }
   void set_chime(tessera::Sound s) { chime_ = s; }
 
@@ -68,14 +64,12 @@ class GuitionSpeaker : public Component, public tessera::Plugin {
 
  protected:
   speaker::Speaker *output_{};
-  speaker::Speaker *speaker_{};  // ts_speaker, the resampler every sound plays on
   number::Number *volume_{};
   tessera::Sound chime_;
   tessera::SoundPlayer sounds_;
   uint32_t started_{0};
   bool checked_{false};
 
-  void bind_screen_sounds();
   // Once, after on_ready: whether the bus runs. The log is the one sign, without a meter on the speaker, that the
   // amplifier gets its clock; it cannot say what the amplifier puts out.
   void check_start() {

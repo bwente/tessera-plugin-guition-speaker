@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1
+- De plugin gebruikt alleen nog Tessera's plugin-API, zodat een release van Tessera de build niet breekt.
+- Het geluid dat de app bij een melding speelt en het belletje van een deurbel spelen niet meer op deze speaker, en een
+  alarm speelt niet meer luider dan het volume van de speaker: de plugin-API heeft daar nog geen manier voor. Geluiden
+  van plugins spelen zoals eerst.
+- De README heeft een foto van de pads die je op het bord doorverbindt.
+
 ## 0.2.0
 - Het geluid dat de app bij een melding speelt, het belletje van een deurbel en een alarm luider dan het volume van het
   scherm spelen nu op deze speaker.
